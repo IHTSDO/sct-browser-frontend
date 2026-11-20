@@ -66,7 +66,7 @@
                             {{/if}}
                         {{/if}}
                         <button type="button" class="btn btn-link unobtrusive-icon more-fields-button pull-right" data-container="body" data-toggle="popover" data-placement="left" data-content="
-                        <table border='1'><tr><th style='padding: 3px;'>DescriptionId</th><th style='padding: 3px;'>Type</th><th style='padding: 3px;'>Language</th><th style='padding: 3px;'>Case Significance</th><th style='padding: 3px;'>Effective Time</th><th style='padding: 3px;'>ModuleId</th></tr>
+                        <table border='1'><tr><th style='padding: 3px;'>{{i18n "i18n_description_id" "Description ID"}}</th><th style='padding: 3px;'>{{i18n "i18n_type" "Type"}}</th><th style='padding: 3px;'>{{i18n "i18n_language" "Language"}}</th><th style='padding: 3px;'>{{i18n "i18n_case_significance" "Case Significance"}}</th><th style='padding: 3px;'>{{i18n "i18n_effective_time" "Effective Time"}}</th><th style='padding: 3px;'>{{i18n "i18n_module_id" "Module ID"}}</th></tr>
                                 <tr><td style='padding: 3px;'>{{descriptionId}}</td><td style='padding: 3px;'>{{parseCS '_' ' ' type}}</td><td style='padding: 3px;'>{{lang}}</td><td style='padding: 3px;'>{{parseCS '_' ' ' caseSignificance}}</td><td style='padding: 3px;'>{{effectiveTime}}</td><td style='padding: 3px;'>{{moduleId}}</td></tr>
                         </table>
                         " data-html="true"><i class="glyphicon glyphicon-info-sign"></i></button>

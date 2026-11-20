@@ -70,8 +70,8 @@
                                 {{/if_eq}}
                             {{/if_eq}}
                             <button type="button" class="btn btn-link unobtrusive-icon more-fields-button pull-right" data-container="body" data-toggle="popover" data-placement="left" data-content="
-                                <table border='1'><tr><th style='padding: 3px;'>TypeId</th><th style='padding: 3px;'>TargetId</th><th style='padding: 3px;'>Modifier</th><th style='padding: 3px;'>Effective Time</th><th style='padding: 3px;'>ModuleId</th></tr>
-                                    <tr><td style='padding: 3px;'>{{type.conceptId}}</td><td style='padding: 3px;'>{{target.conceptId}}</td><td style='padding: 3px;'>{{modifier}}</td><td style='padding: 3px;'>{{effectiveTime}}</td><td style='padding: 3px;'>{{moduleId}}</td></tr>
+                                <table border='1'><tr>{{#if id}}<th style='padding: 3px;'>{{i18n "i18n_relationship_id" "Relationship ID"}}</th>{{/if}}<th style='padding: 3px;'>{{i18n "i18n_type_id" "Type ID"}}</th><th style='padding: 3px;'>{{i18n "i18n_target_id" "Target ID"}}</th><th style='padding: 3px;'>{{i18n "i18n_modifier" "Modifier"}}</th><th style='padding: 3px;'>{{i18n "i18n_effective_time" "Effective Time"}}</th><th style='padding: 3px;'>{{i18n "i18n_module_id" "Module ID"}}</th></tr>
+                                    <tr>{{#if id}}<td style='padding: 3px;'>{{id}}</td>{{/if}}<td style='padding: 3px;'>{{type.conceptId}}</td><td style='padding: 3px;'>{{target.conceptId}}</td><td style='padding: 3px;'>{{modifier}}</td><td style='padding: 3px;'>{{effectiveTime}}</td><td style='padding: 3px;'>{{moduleId}}</td></tr>
                                 </table>
                                 " data-html="true"><i class="glyphicon glyphicon-info-sign"></i></button>
                         </td>
@@ -128,8 +128,8 @@
                                     <td>{{groupId}}</td>
                                     <td><span class='i18n' data-i18n-id='i18n_stated'>{{i18n "i18n_stated" "Stated"}}</span>
                                         <button type="button" class="btn btn-link unobtrusive-icon more-fields-button pull-right" data-container="body" data-toggle="popover" data-placement="left" data-content="
-                                            <table border='1'><tr><th style='padding: 3px;'>TypeId</th><th style='padding: 3px;'>TargetId</th><th style='padding: 3px;'>Modifier</th><th style='padding: 3px;'>Effective Time</th><th style='padding: 3px;'>ModuleId</th></tr>
-                                                <tr><td style='padding: 3px;'>{{type.conceptId}}</td><td style='padding: 3px;'>{{target.conceptId}}</td><td style='padding: 3px;'>{{modifier}}</td><td style='padding: 3px;'>{{effectiveTime}}</td><td style='padding: 3px;'>{{moduleId}}</td></tr>
+                                            <table border='1'><tr>{{#if id}}<th style='padding: 3px;'>{{i18n "i18n_relationship_id" "Relationship ID"}}</th>{{/if}}<th style='padding: 3px;'>{{i18n "i18n_type_id" "Type ID"}}</th><th style='padding: 3px;'>{{i18n "i18n_target_id" "Target ID"}}</th><th style='padding: 3px;'>{{i18n "i18n_modifier" "Modifier"}}</th><th style='padding: 3px;'>{{i18n "i18n_effective_time" "Effective Time"}}</th><th style='padding: 3px;'>{{i18n "i18n_module_id" "Module ID"}}</th></tr>
+                                                <tr>{{#if id}}<td style='padding: 3px;'>{{id}}</td>{{/if}}<td style='padding: 3px;'>{{type.conceptId}}</td><td style='padding: 3px;'>{{target.conceptId}}</td><td style='padding: 3px;'>{{modifier}}</td><td style='padding: 3px;'>{{effectiveTime}}</td><td style='padding: 3px;'>{{moduleId}}</td></tr>
                                             </table>
                                             " data-html="true"><i class="glyphicon glyphicon-info-sign"></i></button>
                                     </td>
@@ -151,7 +151,7 @@
                         <th colspan="4">
                             <span>Axiom</span>
                             <button type="button" class="btn btn-link unobtrusive-icon more-fields-button pull-right" style="padding-top: 0px; padding-bottom: 0px" data-container="body" data-toggle="popover" data-placement="left" data-content="
-                                        <table border='1'><tr><th style='padding: 3px;'>Axiom ID</th><th style='padding: 3px;'>Effective Time</th><th style='padding: 3px;'>ModuleId</th></tr>
+                                        <table border='1'><tr><th style='padding: 3px;'>{{i18n "i18n_axiom_id" "Axiom ID"}}</th><th style='padding: 3px;'>{{i18n "i18n_effective_time" "Effective Time"}}</th><th style='padding: 3px;'>{{i18n "i18n_module_id" "Module ID"}}</th></tr>
                                             <tr><td style='padding: 3px;'>{{axiomId}}</td><td style='padding: 3px;'>{{effectiveTime}}</td><td style='padding: 3px;'>{{moduleId}}</td></tr>
                                         </table>
                                         " data-html="true"><i class="glyphicon glyphicon-info-sign"></i></button>
@@ -204,8 +204,8 @@
                                 <td>{{groupId}}</td>
                                 <td><span class='i18n' data-i18n-id='i18n_stated'>{{i18n "i18n_stated" "Stated"}}</span>
                                     <button type="button" class="btn btn-link unobtrusive-icon more-fields-button pull-right" data-container="body" data-toggle="popover" data-placement="left" data-content="
-                                            <table border='1'><tr><th style='padding: 3px;'>TypeId</th><th style='padding: 3px;'>TargetId</th><th style='padding: 3px;'>Modifier</th></tr>
-                                                <tr><td style='padding: 3px;'>{{type.conceptId}}</td><td style='padding: 3px;'>{{target.conceptId}}</td><td style='padding: 3px;'>{{modifier}}</td></tr>
+                                            <table border='1'><tr>{{#if id}}<th style='padding: 3px;'>{{i18n "i18n_relationship_id" "Relationship ID"}}</th>{{/if}}<th style='padding: 3px;'>{{i18n "i18n_type_id" "Type ID"}}</th><th style='padding: 3px;'>{{i18n "i18n_target_id" "Target ID"}}</th><th style='padding: 3px;'>{{i18n "i18n_modifier" "Modifier"}}</th></tr>
+                                                <tr>{{#if id}}<td style='padding: 3px;'>{{id}}</td>{{/if}}<td style='padding: 3px;'>{{type.conceptId}}</td><td style='padding: 3px;'>{{target.conceptId}}</td><td style='padding: 3px;'>{{modifier}}</td></tr>
                                             </table>
                                             " data-html="true"><i class="glyphicon glyphicon-info-sign"></i></button>
                                 </td>
@@ -227,7 +227,7 @@
                     <th colspan="4">
                         <span>GCI</span>
                         <button type="button" class="btn btn-link unobtrusive-icon more-fields-button pull-right" style="padding-top: 0px; padding-bottom: 0px" data-container="body" data-toggle="popover" data-placement="left" data-content="
-                                            <table border='1'><tr><th style='padding: 3px;'>Axiom ID</th><th style='padding: 3px;'>Effective Time</th><th style='padding: 3px;'>ModuleId</th></tr>
+                                            <table border='1'><tr><th style='padding: 3px;'>{{i18n "i18n_axiom_id" "Axiom ID"}}</th><th style='padding: 3px;'>{{i18n "i18n_effective_time" "Effective Time"}}</th><th style='padding: 3px;'>{{i18n "i18n_module_id" "Module ID"}}</th></tr>
                                                 <tr><td style='padding: 3px;'>{{axiomId}}</td><td style='padding: 3px;'>{{effectiveTime}}</td><td style='padding: 3px;'>{{moduleId}}</td></tr>
                                             </table>
                                             " data-html="true"><i class="glyphicon glyphicon-info-sign"></i></button>
@@ -279,8 +279,8 @@
                                 <td>{{groupId}}</td>
                                 <td><span class='i18n' data-i18n-id='i18n_stated'>{{i18n "i18n_stated" "Stated"}}</span>
                                     <button type="button" class="btn btn-link unobtrusive-icon more-fields-button pull-right" data-container="body" data-toggle="popover" data-placement="left" data-content="
-                                            <table border='1'><tr><th style='padding: 3px;'>TypeId</th><th style='padding: 3px;'>TargetId</th><th style='padding: 3px;'>Modifier</th></tr>
-                                                <tr><td style='padding: 3px;'>{{type.conceptId}}</td><td style='padding: 3px;'>{{target.conceptId}}</td><td style='padding: 3px;'>{{modifier}}</td></tr>
+                                            <table border='1'><tr>{{#if id}}<th style='padding: 3px;'>{{i18n "i18n_relationship_id" "Relationship ID"}}</th>{{/if}}<th style='padding: 3px;'>{{i18n "i18n_type_id" "Type ID"}}</th><th style='padding: 3px;'>{{i18n "i18n_target_id" "Target ID"}}</th><th style='padding: 3px;'>{{i18n "i18n_modifier" "Modifier"}}</th></tr>
+                                                <tr>{{#if id}}<td style='padding: 3px;'>{{id}}</td>{{/if}}<td style='padding: 3px;'>{{type.conceptId}}</td><td style='padding: 3px;'>{{target.conceptId}}</td><td style='padding: 3px;'>{{modifier}}</td></tr>
                                             </table>
                                             " data-html="true"><i class="glyphicon glyphicon-info-sign"></i></button>
                                 </td>
@@ -333,8 +333,8 @@
                         </td>
                         <td><span class='i18n' data-i18n-id='i18n_additional'>{{i18n "i18n_additional" "Additional"}}</span>
                             <button type="button" class="btn btn-link unobtrusive-icon more-fields-button pull-right" data-container="body" data-toggle="popover" data-placement="left" data-content="
-                                            <table border='1'><tr><th style='padding: 3px;'>TypeId</th><th style='padding: 3px;'>TargetId</th><th style='padding: 3px;'>Modifier</th><th style='padding: 3px;'>Effective Time</th><th style='padding: 3px;'>ModuleId</th></tr>
-                                                <tr><td style='padding: 3px;'>{{type.conceptId}}</td><td style='padding: 3px;'>{{target.conceptId}}</td><td style='padding: 3px;'>{{modifier}}</td><td style='padding: 3px;'>{{effectiveTime}}</td><td style='padding: 3px;'>{{moduleId}}</td></tr>
+                                            <table border='1'><tr>{{#if id}}<th style='padding: 3px;'>{{i18n "i18n_relationship_id" "Relationship ID"}}</th>{{/if}}<th style='padding: 3px;'>{{i18n "i18n_type_id" "Type ID"}}</th><th style='padding: 3px;'>{{i18n "i18n_target_id" "Target ID"}}</th><th style='padding: 3px;'>{{i18n "i18n_modifier" "Modifier"}}</th><th style='padding: 3px;'>{{i18n "i18n_effective_time" "Effective Time"}}</th><th style='padding: 3px;'>{{i18n "i18n_module_id" "Module ID"}}</th></tr>
+                                                <tr>{{#if id}}<td style='padding: 3px;'>{{id}}</td>{{/if}}<td style='padding: 3px;'>{{type.conceptId}}</td><td style='padding: 3px;'>{{target.conceptId}}</td><td style='padding: 3px;'>{{modifier}}</td><td style='padding: 3px;'>{{effectiveTime}}</td><td style='padding: 3px;'>{{moduleId}}</td></tr>
                                             </table>
                                             " data-html="true"><i class="glyphicon glyphicon-info-sign"></i></button>
                         </td>
